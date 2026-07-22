@@ -1,0 +1,39 @@
+/* Estilo del tab */
+.tab {
+    display: flex;
+    background-color: #f1f1f1;
+    border: 1px solid #ccc;
+    border-bottom: none;
+}
+
+/* Estilo del boton */
+.tab button {
+    flex: 1;
+    background-color: inherit;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    padding: 14px 16px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+/* Estilo hover cuando se oprima el boton */
+.tab button:hover {
+    background-color: #ddd;
+}
+
+/* Se crea el estado activo del boton */
+.tab button.active {
+    background-color: #ccc;
+    font-weight: bold;
+}
+
+/* Estilo del contenido del tab */
+.tabcontent {
+    display: none;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-top: none;
+    animation: fadeEffect 0.3s;
+}
